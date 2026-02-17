@@ -84,3 +84,75 @@ h1 {
     width: 100px;
     height: 100px;
 }
+
+/* TODO: Style .search-section */
+/* Suggestions:
+   - margin-bottom: 30px
+   - display: flex
+   - gap between input and button
+   - Make it responsive
+*/
+.search-section {
+    margin-bottom: 30px;
+    display: flex;
+    padding: 10px;
+
+
+}
+
+/* TODO: Style #city-input */
+/* Suggestions:
+   - padding: 12px 20px
+   - border-radius: 25px
+   - border: 2px solid #ddd
+   - flex: 1 (to take available space)
+   - font-size: 1rem
+   - Focus state with border color change
+*/
+
+#city-input {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 2px solid #ddd;
+    flex: 1;
+    font-size: 1rem;
+}
+
+/* TODO: Style #search-btn */
+/* Suggestions:
+   - padding: 12px 30px
+   - background: linear-gradient (match your theme)
+   - color: white
+   - border: none
+   - border-radius: 25px
+   - cursor: pointer
+   - Hover effect with transform or opacity
+   - Transition for smooth effects
+*/
+
+#search-btn {
+    padding: 12px 30px;
+    background: linear-gradient(rgb(116, 25, 25));
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+/* TODO: Style .error-message */
+/* Suggestions:
+   - background: light red/pink
+   - color: dark red
+   - padding and border-radius
+   - border-left: thick red border
+   - Add an error icon/emoji
+*/
+
+.error-message {
+    background: light red;
+    color : darkred;
+    padding: 10px;
+    border-radius: 10px;
+    border-left: 2px thick red border;
+}
